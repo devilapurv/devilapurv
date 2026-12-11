@@ -20,12 +20,12 @@
 
 I'm passionate about solving real-world problems through **Data Analytics, Machine Learning, and intelligent data-driven applications**.
 
-- 📊 **Analytics & Business Intelligence:** Using Python, SQL, Excel, and Power BI to uncover patterns, evaluate business performance, and communicate actionable insights.
-- 🤖 **Applied Machine Learning:** Developing predictive and explainable models for fraud detection, risk assessment, forecasting, and sentiment analysis.
-- 🔬 **Research & Technical Interests:** Published research in NLP and Computer Vision, with interests in Deep Learning, Generative AI, RAG, and Data Engineering.
-- 🎯 **My Approach:** Combining analytical thinking, technical problem-solving, and business understanding to build practical, reliable solutions.
+- **Analytics & Business Intelligence:** Using Python, SQL, Excel, and Power BI to uncover patterns, evaluate business performance, and communicate actionable insights.
+- **Applied Machine Learning:** Developing predictive and explainable models for fraud detection, risk assessment, forecasting, and sentiment analysis.
+- **Research & Technical Interests:** Published research in NLP and Computer Vision, with interests in Deep Learning, Generative AI, RAG, and Data Engineering.
+- **My Approach:** Combining analytical thinking, technical problem-solving, and business understanding to build practical, reliable solutions.
 
-🎓 Currently pursuing a **Post Graduate Program in Data Science & Analytics at Imarticus Learning, Pune.**
+ Currently pursuing a **Post Graduate Program in Data Science & Analytics at Imarticus Learning, Pune.**
 <details>
 <summary><b>🔍 Explore My Approach</b></summary>
 
@@ -33,18 +33,18 @@ I'm passionate about solving real-world problems through **Data Analytics, Machi
 
 | Stage | How I Approach It |
 | :--- | :--- |
-| 🎯 Problem Understanding | Define the objective, business requirements, and success metrics. |
-| 🧹 Data Preparation | Clean, validate, and transform raw data to ensure reliability. |
-| 📊 Exploratory Analysis | Uncover patterns, relationships, anomalies, and meaningful trends. |
-| ⚙️ Model Development | Select suitable algorithms based on the problem and data characteristics. |
-| 📈 Evaluation & Explainability | Assess model performance, interpret predictions, and identify limitations. |
-| 🚀 Solution Delivery | Translate findings into interactive dashboards, applications, and actionable recommendations. |
+| Problem Understanding | Define the objective, business requirements, and success metrics. |
+| Data Preparation | Clean, validate, and transform raw data to ensure reliability. |
+| Exploratory Analysis | Uncover patterns, relationships, anomalies, and meaningful trends. |
+| Model Development | Select suitable algorithms based on the problem and data characteristics. |
+| Evaluation & Explainability | Assess model performance, interpret predictions, and identify limitations. |
+| Solution Delivery | Translate findings into interactive dashboards, applications, and actionable recommendations. |
 
 </details>
 
 <a name="technical-toolkit"></a>
 
-## 🛠️ Technical Toolkit
+## Technical Toolkit
 
 <div align="center">
 
@@ -100,7 +100,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 
 <a name="project-civicpulse"></a>
 
-### 01 · 🏙️ [CivicPulse India — Civic Complaint Intelligence](https://github.com/devilapurv/CivicPulse-India)
+### 01 · [CivicPulse India — Civic Complaint Intelligence](https://github.com/devilapurv/CivicPulse-India)
 
 **Tech Stack:** `Python` · `Scikit-learn` · `Pandas` · `Streamlit`
 
@@ -113,7 +113,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 
 <a name="project-fraudshield"></a>
 
-### 02 · 🛡️ [FraudShield AI — Credit Card Fraud Detection](https://github.com/devilapurv/FraudShield-AI)
+### 02 · [FraudShield AI — Credit Card Fraud Detection](https://github.com/devilapurv/FraudShield-AI)
 
 **Tech Stack:** `Python` · `XGBoost` · `SHAP` · `Scikit-learn` · `Streamlit`
 
@@ -126,7 +126,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 
 <a name="project-sentiment"></a>
 
-### 03 · 💬 [SentimentScope — Customer Review Intelligence](https://github.com/devilapurv/SentimentScope)
+### 03 · [SentimentScope — Customer Review Intelligence](https://github.com/devilapurv/SentimentScope)
 
 **Tech Stack:** `Python` · `NLP` · `TF-IDF` · `Logistic Regression` · `Streamlit` · `Plotly`
 
@@ -139,7 +139,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 
 <a name="project-water"></a>
 
-### 04 · 💧 [WaterPotability AI — Water Quality Prediction](https://github.com/devilapurv/Water-Potability-AI)
+### 04 · [WaterPotability AI — Water Quality Prediction](https://github.com/devilapurv/Water-Potability-AI)
 
 **Tech Stack:** `Python` · `Scikit-learn` · `Random Forest` · `Streamlit` · `Plotly`
 
@@ -152,7 +152,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 
 <a name="project-admission"></a>
 
-### 05 · 🎓 [Admission Prediction & Customer Segmentation](https://github.com/devilapurv/Admission-Prediction-and-Customer-Segmentation)
+### 05 · [Admission Prediction & Customer Segmentation](https://github.com/devilapurv/Admission-Prediction-and-Customer-Segmentation)
 
 **Tech Stack:** `Python` · `Scikit-learn` · `Logistic Regression` · `PCA` · `K-Means` · `SMOTE`
 
@@ -165,7 +165,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 
 <a name="project-insurance"></a>
 
-### 06 · 📊 [Insurance Claims Analytics & Fraud Risk Assessment](https://github.com/devilapurv/Insurance-Claims-Analytics-PowerBI)
+### 06 · [Insurance Claims Analytics & Fraud Risk Assessment](https://github.com/devilapurv/Insurance-Claims-Analytics-PowerBI)
 
 **Tech Stack:** `Power BI` · `DAX` · `Power Query` · `Data Visualization`
 
@@ -180,7 +180,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 <summary><b>📂 Explore more projects — Live Sketch and Python Data Analytics</b></summary>
 <br>
 
-### 07 · 🎨 [Live Sketch Using Python](https://github.com/devilapurv/Live-Sketch-Using-Python)
+### 07 · [Live Sketch Using Python](https://github.com/devilapurv/Live-Sketch-Using-Python)
 
 **Tech Stack:** `Python` · `Computer Vision` · `Image Processing`
 
@@ -190,7 +190,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 
 [**🔗 Explore Repository**](https://github.com/devilapurv/Live-Sketch-Using-Python)
 
-### 08 · 📈 [Python Data Analytics](https://github.com/devilapurv/Python-Data-Analytics)
+### 08 · [Python Data Analytics](https://github.com/devilapurv/Python-Data-Analytics)
 
 **Tech Stack:** `Python` · `Pandas` · `NumPy` · `Data Visualization`
 
@@ -214,7 +214,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 
 ## 📚 Research & Publications
 
-### 🔐 Personally Identifiable Information Detection Using Natural Language Processing
+### Personally Identifiable Information Detection Using Natural Language Processing
 
 **Published:** May 2024 | **Journal:** Journal of Information Security System and Cyber Criminology Research (MAT Journals)
 
@@ -224,7 +224,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 
 🔗 **[Read Research Paper](https://matjournals.net/engineering/index.php/JoISSCCR/article/view/443)**
 
-### 👁️ Object Detection and Tracking System (ODTP)
+###  Object Detection and Tracking System (ODTP)
 
 **Published:** 2022 | **Journal:** Research and Reviews: Advancement in Robotics, Volume 5, Issue 1 (HBRP Publications)
 
@@ -240,7 +240,7 @@ Explore by problem domain. Select a project below to jump to its full descriptio
 
 ## ✍️ Technical Articles
 
-### 🔐 [How Natural Language Processing Can Protect Your Personal Information](https://medium.com/@apurvsingh_43308/how-natural-language-processing-can-protect-your-personal-information-74b5a8045d56)
+### [How Natural Language Processing Can Protect Your Personal Information](https://medium.com/@apurvsingh_43308/how-natural-language-processing-can-protect-your-personal-information-74b5a8045d56)
 
 **Topics:** `NLP` · `Data Privacy` · `Personal Information Protection`
 
